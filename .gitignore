@@ -1,0 +1,44 @@
+# Запрет по умолчанию
+*
+
+# Каталоги с проверенными файлами
+!/docs/
+!/examples/
+!/results/
+!/assets/
+!/screenshots/
+!/demo/
+!/presentation/
+
+# Поимённый список материалов
+!/.gitignore
+!/COPYRIGHT.md
+!/README.md
+!/assets/ecg_confusion_matrix.png
+!/assets/ecg_pr_curve.png
+!/assets/ecg_roc_curve.png
+!/assets/st_confusion_matrix.png
+!/assets/st_learning_epochs.png
+!/assets/yolo_comparison.png
+!/demo/README.md
+!/docs/agent_description.md
+!/docs/architecture.md
+!/docs/technical_overview.md
+!/examples/README.md
+!/examples/agent_decision.py
+!/examples/agent_logging.py
+!/examples/image_quality.py
+!/examples/parallel_analysis.py
+!/examples/report_builder.py
+!/examples/test_agent.py
+!/presentation/README.md
+!/results/agent_results.md
+!/results/model_metrics.csv
+!/results/testing_summary.md
+!/screenshots/README.md
+!/screenshots/conclusion.png
+!/screenshots/export.png
+!/screenshots/lead-analysis.png
+!/screenshots/pdf-preview.png
+!/screenshots/trace.png
+!/screenshots/upload.png
